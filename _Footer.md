@@ -1,1 +1,1 @@
-![](file:///C:/Users/spyro/Desktop/WhatsApp%20Image%202019-12-08%20at%2013.52.02.jpeg)
+![Polynom](https://i.ytimg.com/vi/HJII-SKVEYg/maxresdefault.jpg)
