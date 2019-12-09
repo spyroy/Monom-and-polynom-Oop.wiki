@@ -4,11 +4,13 @@
 Polynom class uses Monom class to create group of Monoms which called Polynom.
 
 Polynom also have all basic mathematical operations and also more complex functions such as:
-*root, which returns when the functions get zero on x and y axis.
-*area, which computes the definite integrals of a function.
+* root, which returns when the functions get zero on x and y axis.
+* area, which computes the definite integrals of a function.
 
 the Polynom can be created in two ways:
-*from a string, such as - "x^3+5^2-x*3"
-*from another Polynom.
+* from a string, such as - "x^3+5^2-x*3"
+* from another Polynom.
+
+for empty polynom the class will return the zero polynom! (aka 0).
 
 for more information about Polynom: https://en.wikipedia.org/wiki/Polynomial 
